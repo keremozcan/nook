@@ -17,3 +17,4 @@
   - **Removed:** Murdoku's corner clue (undefined in irregular rooms), Patches' diamond, the old `ui/app.js`.
   - **Behaviour:** one saved puzzle per game; a win that used Hint doesn't set a best time; dark mode follows the system.
 - **2026-10-26 · Nook PM:** Pinpoint keeps accepting broad answers ("fruit", "days") because the players include a child. The CCO's wording calls stand (CCO principle, 2026-10-22).
+- **2026-11-13 · Kerem** No further development. Don't build on it again.
